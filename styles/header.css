@@ -40,6 +40,8 @@ a:hover{
     align-items: center;
     justify-content: center;
     transition: background-color 0.28s;
+    cursor: pointer;
+    position: relative;
 }
 
 .google-apps:hover{
@@ -49,6 +51,27 @@ a:hover{
 .google-apps-icon{
     filter: invert(1);
     height: 24px;
+}
+
+.google-apps .tip{
+    position: absolute;
+    background-color: rgb(59, 63, 66);
+    display: flex;
+    align-items: center;
+    height: 24px;
+    padding: 0px 6px;
+    border-radius: 4px;
+    bottom: -28px;
+    opacity: 0;
+    transition: opacity 0.1s;
+    transition-delay: 0s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.google-apps:hover .tip{
+    opacity: 0.9;
+    transition-delay: 0.5s;
 }
 
 .profile{
@@ -62,6 +85,7 @@ a:hover{
     align-items: center;
     justify-content: center;
     transition: background-color 0.28s;
+    cursor: pointer;
 }
 
 .profile:hover{
