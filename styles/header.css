@@ -1,0 +1,75 @@
+header{
+    height: 64px;
+    padding-right: 12px;
+    font-family: arial, sans-serif;
+    display: flex;
+    justify-content:end;
+    align-items: center;
+}
+
+.header-link-container{
+    padding-right: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.gmail-div, .pic-div{
+    padding-left: 15px;
+    display: flex;
+    align-items: center;
+}
+
+.gmail-div a, .pic-div a{
+    height: 24px;
+    display: flex;
+    align-items: center;
+}
+
+a:hover{
+    text-decoration: underline white;
+}
+
+.google-apps{
+    background-color: rgb(54, 56, 64);
+    height: 40px;
+    width: 40px;
+    padding: 4px 0.8px 4px 0;
+    border: none;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.28s;
+}
+
+.google-apps:hover{
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.google-apps-icon{
+    filter: invert(1);
+    height: 24px;
+}
+
+.profile{
+    background-color: rgb(54, 56, 64);
+    height: 40px;
+    width: 40px;
+    margin: 4px 2px 4px 7px;
+    border: none;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: background-color 0.28s;
+}
+
+.profile:hover{
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+.profile-icon{
+    height: 32px;
+    padding: 4px;
+    border-radius: 50px;
+}
