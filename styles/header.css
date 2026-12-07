@@ -67,6 +67,7 @@ a:hover{
     transition-delay: 0s;
     pointer-events: none;
     white-space: nowrap;
+    z-index: 89;
 }
 
 .google-apps:hover .tip{
@@ -86,6 +87,7 @@ a:hover{
     justify-content: center;
     transition: background-color 0.28s;
     cursor: pointer;
+    position: relative;
 }
 
 .profile:hover{
@@ -96,4 +98,31 @@ a:hover{
     height: 32px;
     padding: 4px;
     border-radius: 50px;
+}
+
+.profile .tip{
+    background-color: rgb(59, 63, 66);
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items:flex-start;
+    padding: 2px 9px 5px 8px;
+    border-radius: 4px;
+    bottom: -64px;
+    left: -120px;
+    opacity: 0;
+    transition: opacity 0.1s;
+    transition-delay: 0s;
+    pointer-events: none;
+    white-space: nowrap;
+    z-index: 90;
+}
+
+.profile:hover .tip{
+    opacity: 0.9;
+    transition-delay: 0.5s;
+}
+
+.profile-detail{
+    color: rgb(196, 199, 197);
 }
