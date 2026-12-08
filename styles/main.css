@@ -104,7 +104,85 @@
     justify-content: center;
     align-items: center;
     cursor: pointer;
+
+    /*ai-search-btn hover animációjához szükséges*/
+    position: relative;
+    z-index: 1;
 }
+
+.ai-search-btn > *{
+    position: relative;
+    z-index: 2;
+}
+
+@property --deg{
+    syntax: '<angle>';
+    inherits: true;
+    initial-value: 0deg;
+}
+
+.ai-search-btn::before, .ai-search-btn::after{
+    content: "";
+    position: absolute;
+    inset: -2px;
+    padding: 2px;
+    background: conic-gradient(
+        from var(--deg) at center,
+        red,
+        yellow,
+        rgb(60, 255, 0),
+        rgb(0, 115, 255),
+        white, white, white, white, white,
+        red
+    );
+    border-radius: inherit;
+    z-index: 2;
+    -webkit-mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask:
+        linear-gradient(#fff 0 0) content-box,
+        linear-gradient(#fff 0 0);
+    mask-composite: exclude;
+    opacity: 0;
+    transition: opacity 0.2s;
+    pointer-events: none;
+}
+
+.ai-search-btn::after{
+    content: "";
+    position: absolute;
+    inset: -2px;
+    border-radius: inherit;
+    background: conic-gradient(
+        from var(--deg) at center,
+        red,
+        yellow,
+        rgb(60, 255, 0),
+        rgb(0, 115, 255),
+        white, white, white, white, white,
+        red
+    );
+    filter: blur(8px);
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.2s;
+    pointer-events: none;
+}
+
+.ai-search-btn:hover::before, .ai-search-btn:hover::after{
+    opacity: 1;
+    animation: autoRotate 2s linear infinite;
+}
+
+@keyframes autoRotate{
+    to{
+        --deg: 360deg;
+    }
+}
+
+
 
 .ai-search-btn p{
     color: black;
