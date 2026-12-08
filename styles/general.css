@@ -19,3 +19,12 @@ p{
     font-size: 13px;
     color: white;
 }
+
+input{
+    font-family: 'Segoe UI', Tahoma, sans-serif;
+    font-size: 16px;
+}
+
+input::placeholder{
+    color: rgb(171, 171, 171);
+}

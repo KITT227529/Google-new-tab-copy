@@ -42,9 +42,9 @@
     padding-right: 10px;
     display: flex;
     align-items: center;
-    height: 56px;
+    height: 55px;
     width: 726px;
-    border: none;
+    border: 1px solid rgb(218, 220, 224);
     border-radius: 28px;
 }
 
@@ -65,7 +65,7 @@
 }
 
 .search-add-btn{
-    margin-right: 5px;
+    margin-right: 4px;
 }
 
 .search-add-icon{
@@ -73,7 +73,7 @@
 }
 
 .searchbar{
-    height: 54px;
+    height: 52px;
     border: none;
     flex: 1;
 }
@@ -84,6 +84,7 @@
 
 .voice-search-icon{
     height: 22px;
+    padding-bottom: 1px;
 }
 
 .pic-search-icon{
@@ -92,7 +93,7 @@
 
 .ai-search-btn{
     height: 36px;
-    padding-left: 8px;
+    padding-left: 8.5px;
     padding-right: 12px;
     margin-left: 10px;
     white-space: nowrap;
@@ -105,16 +106,28 @@
     cursor: pointer;
 }
 
-.ai-search-btn:hover{
-}
-
 .ai-search-btn p{
     color: black;
     font-weight: 500;
     padding-bottom: 1px;
 }
 
-.ai-search-icon{
+.ai-search-icon-container{
     height: 17px;
+    position: relative;
+}
+
+.ai-search-icon{
+    height: 16.7px;
     margin-right: 5px;
+}
+
+.ai-search-icon-container .gemini-icon{
+    height: 6.8px;
+    padding-left: 1.5px;
+    background-color: rgb(243, 245, 246);
+    border-radius: 3px;
+    position: absolute;
+    top: 0px;
+    right: 5px;
 }
