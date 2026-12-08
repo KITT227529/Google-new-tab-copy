@@ -1,4 +1,4 @@
-.main-img-container{
+.main-img-container, .search-section{
     display:flex;
     justify-content: center;
 }
@@ -16,7 +16,7 @@
 .share-btn{
     background-color: rgb(34, 36, 42);
     border: none;
-    padding: 9px;
+    padding: 7px 8px 7px 7px;
     border-radius: 16px;
     display: flex;
     justify-content: center;
@@ -26,7 +26,77 @@
     bottom: 0;
 }
 
+.share-btn:hover{
+    background-color: rgb(48, 50, 57);
+}
+
 .share-icon{
-    height: 14px;
-    filter: invert(1);
+    height: 18px;
+    width: 17px;
+}
+
+.search-container{
+    background-color: white;
+    margin-top: 38px;
+    padding-left: 10px;
+    padding-right: 10px;
+    display: flex;
+    align-items: center;
+    height: 56px;
+    width: 746px;
+    border: none;
+    border-radius: 28px;
+}
+
+.search-add-btn, .voice-search-btn, .pic-search-btn{
+    height: 36px;
+    width: 36px;
+    border: none;
+    border-radius: 18px;
+    background-color: lightblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.search-add-btn:hover, .voice-search-btn:hover, .pic-search-btn:hover{
+    background-color: rgb(233, 233, 234);
+}
+
+.search-add-btn{
+    margin-right: 5px;
+}
+
+.search-add-icon{
+    height: 17px;
+}
+
+.searchbar{
+    height: 54px;
+    border: none;
+    flex: 1;
+}
+
+.voice-search-btn{
+    margin-right: 5px;
+}
+
+.ai-search-btn{
+    height: 36px;
+    width: 80px;
+    margin-left: 10px;
+    white-space: nowrap;
+    border: none;
+    border-radius: 18px;
+    background-color: rgb(233, 233, 234);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.ai-search-btn p{
+    color: black;
+    font-weight: 500;
 }
