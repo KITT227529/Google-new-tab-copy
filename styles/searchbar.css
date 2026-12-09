@@ -8,6 +8,7 @@
 .search-container{
     background-color: white;
     margin-top: 38px;
+    margin-bottom: 16px;
     padding-left: 10px;
     padding-right: 10px;
     display: flex;

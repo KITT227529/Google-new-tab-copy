@@ -1,4 +1,77 @@
 .ai-function-container{
     display: flex;
     align-items: center;
+    gap: 14px;
+}
+
+.ai-function{
+    height: 56px;
+    width: 240px;
+    background-color: rgb(34, 36, 42);
+    border: none;
+    border-radius: 16px;
+    gap: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.ai-function:hover{
+    background-color: rgb(69, 70, 76);
+}
+
+.function-icon-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.function-icon{
+    position: relative;
+}
+
+.ai-search-function-icon{
+    height: 18.35px;
+    padding-left: 0.5px;
+    margin-top: 2px;
+}
+
+.ai-gemini-icon{
+    height: 7.5px;
+    background-color: rgb(34, 36, 42);
+    padding-left: 1.6px;
+    border-radius: 8px;
+    position: absolute;
+    top: 2.6px;
+    right: 0.5px;
+}
+
+.function-infs{
+    width: 179.663px;
+    margin-bottom: 1px;
+    margin-left: 1px;
+    text-align: left;
+}
+
+.function-title{
+    color: rgb(218, 219, 229);
+    font-weight: 500;
+    line-height: 20px;
+    text-wrap-mode: nowrap;
+    white-space-collapse: collapse;
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+}
+
+.function-details{
+    font-size: 12px;
+    color: rgb(194, 195, 204);
+    font-weight: 400;
+    line-height: 18px;
+}
+
+.ai-pic-fuction-icon{
+    height: 19px;
+    padding-left: 1px;
 }
