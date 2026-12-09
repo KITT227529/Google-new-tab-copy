@@ -5,7 +5,13 @@
 }
 
 .shortcut-grid-container{
-    display: grid;
+    width: 100%;
+    max-width: 1137px;
+    border: 1px solid red;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
 }
 
 .shortcut{
