@@ -1,0 +1,36 @@
+.main-img-container{
+    display:flex;
+    justify-content: center;
+}
+
+.main-img-div{
+    margin-top: -8px;
+    height: 168px;
+    position: relative;
+}
+
+.main-img{
+    height: 100%;
+}
+
+.share-btn{
+    background-color: rgb(34, 36, 42);
+    border: none;
+    padding: 7px 8px 7px 7px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    right: -40px;
+    bottom: 0;
+}
+
+.share-btn:hover{
+    background-color: rgb(48, 50, 57);
+}
+
+.share-icon{
+    height: 18px;
+    width: 17px;
+}
