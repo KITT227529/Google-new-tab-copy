@@ -8,10 +8,10 @@
     width: 100%;
     max-width: 1137px;
     border: 1px solid red;
+    margin-top: 40px;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 10px;
 }
 
 .shortcut{
@@ -22,4 +22,28 @@
     justify-content: center;
     align-items: center;
     flex-direction: column;
+}
+
+.shortcut-logo-div{
+    height: 48px;
+    width: 48px;
+    background-color: rgb(34, 36, 42);
+    border-radius: 24px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.shortcut-logo{
+    max-height: 26px;
+    max-width: 25px;
+}
+
+.shortcut-name-container{
+    width: 100%;
+    padding: 2px 8px;
+    margin-top: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
