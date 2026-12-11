@@ -47,6 +47,10 @@
     right: 0.5px;
 }
 
+.ai-function:hover .ai-gemini-icon{
+    background-color: rgb(69, 70, 76);
+}
+
 .function-infs{
     width: 179.663px;
     margin-bottom: 1px;
