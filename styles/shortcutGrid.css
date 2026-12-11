@@ -4,6 +4,10 @@
     align-items: center;
 }
 
+.shortcut-grid-section a{
+    text-decoration: none;
+}
+
 .shortcut-grid-container{
     width: 100%;
     max-width: 1137px;
@@ -22,6 +26,7 @@
     align-items: center;
     flex-direction: column;
     cursor: pointer;
+    position: relative;
 }
 
 .shortcut:hover{
@@ -104,4 +109,43 @@
     padding-bottom: 0.5px;
     padding-right: 1px;
     transform: rotate(45deg);
+}
+
+.shortcut-more-div{
+    background-color: rgb(54, 56, 64);
+    padding: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: none;
+    border-radius: 14px;
+    position: absolute;
+    top: 5px;
+    right: 3px;
+    cursor: pointer;
+
+    opacity: 0;
+    transition: opacity 0.16s;
+    transition-delay: 0s;
+    pointer-events: none;
+    white-space: nowrap;
+}
+
+.shortcut:hover .shortcut-more-div{
+    background-color: rgb(69, 70, 76);
+    opacity: 1;
+    pointer-events: auto;
+    transition-delay: 0.4s;
+}
+
+.shortcut:hover .shortcut-more-div:hover{
+    background-color: rgb(79, 81, 89);
+}
+
+.shortcut-more-icon{
+    height: 19px;
+}
+
+.shortcut-more-div:hover .shortcut-more-icon{
+    opacity: 0.8;
 }
