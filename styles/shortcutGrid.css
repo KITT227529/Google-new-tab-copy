@@ -7,7 +7,6 @@
 .shortcut-grid-container{
     width: 100%;
     max-width: 1137px;
-    border: 1px solid red;
     margin-top: 40px;
     display: flex;
     flex-wrap: wrap;
@@ -17,17 +16,29 @@
 .shortcut{
     height: 112px;
     width: 112px;
-    background-color: rgb(69, 70, 76);
+    border-radius: 4px;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    cursor: pointer;
+}
+
+.shortcut:hover{
+    background-color: rgb(69, 70, 76);
+}
+
+.shortcut-logo-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .shortcut-logo-div{
     height: 48px;
     width: 48px;
     background-color: rgb(34, 36, 42);
+    margin-top: 6px;
     border-radius: 24px;
     display: flex;
     justify-content: center;
@@ -36,14 +47,61 @@
 
 .shortcut-logo{
     max-height: 26px;
-    max-width: 25px;
+    max-width: 24px;
 }
 
 .shortcut-name-container{
     width: 100%;
     padding: 2px 8px;
-    margin-top: 6px;
+    margin-top: 13px;
     display: flex;
     justify-content: center;
     align-items: center;
+}
+
+.shortcut-name-container p{
+    color: rgb(232, 234, 237);
+    height: 17.6px;
+    max-width: 102px;
+    text-wrap-mode: nowrap;
+    white-space-collapse: collapse;
+    overflow-x: hidden;
+    text-overflow: ellipsis;
+}
+
+.hasznaltauto-icon{
+    width: 24px;
+    height: 24px;
+    background-color: rgb(255, 69, 0);
+    border-radius: 12px;
+}
+
+.shortcut-btn{
+    height: 112px;
+    width: 112px;
+    border-radius: 4px;
+    padding: 0;
+    border: none;
+    background-color: rgb(54, 56, 64);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+.shortcut-btn:hover{
+    background-color: rgb(69, 70, 76);
+}
+
+.shortcut-add-icon{
+    height: 16px;
+    width: 16px;
+}
+
+.shortcut-shrink-icon{
+    height: 21.5px;
+    padding-bottom: 0.5px;
+    padding-right: 1px;
+    transform: rotate(45deg);
 }
