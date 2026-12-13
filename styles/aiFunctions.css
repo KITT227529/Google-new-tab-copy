@@ -79,3 +79,10 @@
     height: 19px;
     padding-left: 1px;
 }
+
+@media (max-width: 671.9px){
+    .ai-function-container{
+        width: 451px;
+        flex-direction: column;
+    }
+}
