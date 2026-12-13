@@ -63,3 +63,17 @@
 .edit-chrome-div p{
     color: rgb(194, 231, 255);
 }
+
+@media (max-width: 549.9px){
+    .edit-chrome-div{
+        padding: 7px;
+    }
+
+    .edit-chrome-div img{
+        height: 18px;
+    }
+    
+    .edit-chrome-div p{
+        display: none;
+    }
+}
