@@ -178,3 +178,36 @@
     top: 0px;
     right: 5px;
 }
+
+@media (max-width: 899.9px){
+    .search-container{
+        width: 541px;
+    }
+}
+
+@media (max-width: 671.9px){
+    .search-container{
+        width: 429px;
+    }
+}
+
+@media (max-width: 559.9px){
+    .search-container{
+        width: 317px;
+        padding-right: 9px;
+        padding-left: 10.5px;
+    }
+
+    .searchbar{
+        width: 101px;
+        margin-left: 0;
+    }
+
+    .voice-search-btn{
+        margin-right: 7px;
+    }
+
+    .ai-search-btn{
+        margin-left: 15px;
+    }
+}
