@@ -24,7 +24,7 @@
     width: 36px;
     border: none;
     border-radius: 18px;
-    background-color: white;
+    background-color: transparent;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -103,7 +103,7 @@
         yellow,
         rgb(60, 255, 0),
         rgb(0, 115, 255),
-        white, white, white, white, white,
+        transparent, transparent, transparent, transparent, transparent,
         red
     );
     border-radius: inherit;
@@ -132,7 +132,7 @@
         yellow,
         rgb(60, 255, 0),
         rgb(0, 115, 255),
-        white, white, white, white, white,
+        transparent, transparent, transparent, transparent, transparent,
         red
     );
     filter: blur(8px);

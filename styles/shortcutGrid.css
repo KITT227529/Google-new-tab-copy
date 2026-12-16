@@ -89,7 +89,7 @@
     border-radius: 4px;
     padding: 0;
     border: none;
-    background-color: rgb(54, 56, 64);
+    background-color: transparent;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -114,7 +114,7 @@
 }
 
 .shortcut-more-div{
-    background-color: rgb(54, 56, 64);
+    background-color: transparent;
     padding: 4px;
     display: flex;
     justify-content: center;
@@ -134,7 +134,7 @@
 }
 
 .shortcut:hover .shortcut-more-div{
-    background-color: rgb(69, 70, 76);
+    background-color: transparent;
     opacity: 1;
     pointer-events: auto;
     transition-delay: 0.4s;
